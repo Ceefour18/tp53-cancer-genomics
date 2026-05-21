@@ -1,0 +1,17 @@
+# Virtual environment
+tp53_env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+logs/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Large data files
+data/raw/blast_results.xml

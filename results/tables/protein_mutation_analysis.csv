@@ -1,0 +1,6 @@
+Label,DNA Position,Original Base,Mutated Base,Normal Protein Len,Mutant Protein Len,Number of AA Changes,First AA Change,Impact
+R175H,666,G,A,393,393,1,"{'AA Position': 175, 'Normal AA': 'R', 'Mutant AA': 'H'}",Missense — single amino acid change
+R248W,884,C,T,393,393,1,"{'AA Position': 248, 'Normal AA': 'R', 'Mutant AA': 'W'}",Missense — single amino acid change
+R273H,960,G,A,393,393,1,"{'AA Position': 273, 'Normal AA': 'R', 'Mutant AA': 'H'}",Missense — single amino acid change
+G245S,875,G,A,393,393,1,"{'AA Position': 245, 'Normal AA': 'G', 'Mutant AA': 'S'}",Missense — single amino acid change
+Y220C,801,A,G,393,393,1,"{'AA Position': 220, 'Normal AA': 'Y', 'Mutant AA': 'C'}",Missense — single amino acid change

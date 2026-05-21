@@ -1,0 +1,6 @@
+Label,DNA Position,Protein Position,Domain,Domain Short,Impact,AA Changes,Severity Score
+R175H,666,175,DNA-Binding Domain,DBD,Missense — single amino acid change,1,8
+R248W,884,248,DNA-Binding Domain,DBD,Missense — single amino acid change,1,8
+R273H,960,273,DNA-Binding Domain,DBD,Missense — single amino acid change,1,8
+G245S,875,245,DNA-Binding Domain,DBD,Missense — single amino acid change,1,8
+Y220C,801,220,DNA-Binding Domain,DBD,Missense — single amino acid change,1,8

@@ -1,0 +1,274 @@
+============================================================
+  TP53 CANCER GENOMICS PIPELINE
+  FINAL REPORT
+  Generated : 2026-05-21 09:37:05
+============================================================
+
+Author  : Akinsola Clement
+Project : TP53 Cancer Genomics Pipeline
+============================================================
+
+============================================================
+SECTION 1 — REFERENCE SEQUENCE SUMMARY
+============================================================
+
+  Gene               : TP53 (Tumour Protein p53)
+  Accession          : NM_000546.6
+  Chromosome         : 17 (GRCh38: 7,661,779–7,687,538)
+  mRNA length        : 2,512 bp
+  CDS start          : position 142
+  GC content         : 53.38%
+  Protein length     : 393 amino acids
+  First 3 amino acids: MEE
+
+  Biological role:
+  p53 is the guardian of the genome.
+  It detects DNA damage and activates repair,
+  cell cycle arrest or apoptosis.
+  Mutated in over 50% of all human cancers.
+
+============================================================
+SECTION 2 — CLINVAR VARIANT STATISTICS
+============================================================
+
+  Source             : NCBI ClinVar
+  Search criteria    : TP53 gene, GRCh38, cancer
+  Total variants     : 2,319
+
+  Germline Classification:
+    Pathogenic               : 335
+    Likely pathogenic        : 75
+    Uncertain significance   : 512
+    Likely benign            : 422
+    Benign                   : 52
+
+  Oncogenicity:
+    Oncogenic                : 107
+    Likely oncogenic         : 61
+
+  Variant Types:
+    single nucleotide variant          : 1,849
+    Deletion                           : 261
+    Duplication                        : 94
+    Indel                              : 68
+    Microsatellite                     : 28
+    Insertion                          : 18
+    Inversion                          : 1
+
+============================================================
+SECTION 3 — MUTATION ANALYSIS
+============================================================
+
+  Total variants analysed  : 2,319
+  Unique genomic positions : 14
+  Transitions              : 10
+  Transversions            : 5
+
+  Top 5 Nucleotide Changes:
+    C>T : 8
+    G>A : 2
+    C>A : 2
+    G>C : 1
+    A>C : 1
+
+  Top 5 Mutation Hotspot Positions (GRCh38):
+    Position 7667906.0 : 2 variants
+    Position 7667874.0 : 1 variants
+    Position 7667880.0 : 1 variants
+    Position 7667888.0 : 1 variants
+    Position 7667899.0 : 1 variants
+
+============================================================
+SECTION 4 — PROTEIN TRANSLATION AND MUTATION IMPACT
+============================================================
+
+  Normal protein length    : 393 amino acids
+  Mutations modelled       : 5
+  Mutations with AA change : 5
+  Synonymous mutations     : 0
+
+  Hotspot Mutation Details:
+
+  R175H
+    DNA change  : G → A
+    AA change   : {'AA Position': 175, 'Normal AA': 'R', 'Mutant AA': 'H'}
+    Impact      : Missense — single amino acid change
+
+  R248W
+    DNA change  : C → T
+    AA change   : {'AA Position': 248, 'Normal AA': 'R', 'Mutant AA': 'W'}
+    Impact      : Missense — single amino acid change
+
+  R273H
+    DNA change  : G → A
+    AA change   : {'AA Position': 273, 'Normal AA': 'R', 'Mutant AA': 'H'}
+    Impact      : Missense — single amino acid change
+
+  G245S
+    DNA change  : G → A
+    AA change   : {'AA Position': 245, 'Normal AA': 'G', 'Mutant AA': 'S'}
+    Impact      : Missense — single amino acid change
+
+  Y220C
+    DNA change  : A → G
+    AA change   : {'AA Position': 220, 'Normal AA': 'Y', 'Mutant AA': 'C'}
+    Impact      : Missense — single amino acid change
+
+
+============================================================
+SECTION 5 — BLAST SEQUENCE ANALYSIS
+============================================================
+
+  Query sequence     : NM_000546.6 (full 2,512 bp)
+  Database searched  : NCBI nucleotide (nt)
+  Total hits         : 20
+  Best identity      : 100.00%
+  Average identity   : 99.46%
+  Lowest identity    : 97.65%
+  Best E-value       : 0.0
+
+  Conservation Classification:
+
+  Top 3 BLAST Hits:
+    1. gi|1808862652|ref|NM_000546.6| Homo sapiens tumor protein p5
+       Identity: 100.0%  Coverage: 100.0%  E-value: 0.0
+    2. gi|631786534|tpe|HG975427.1| TPA: Homo sapiens Processed tra
+       Identity: 100.0%  Coverage: 100.0%  E-value: 0.0
+    3. gi|2246031054|ref|NM_001407265.1| Homo sapiens tumor protein
+       Identity: 100.0%  Coverage: 95.46%  E-value: 0.0
+
+============================================================
+SECTION 6 — FUNCTIONAL DOMAIN ANNOTATION
+============================================================
+
+  Mutations annotated      : 5
+  Domains affected         : 1
+  Average severity score   : 8.0 / 10
+
+  Mutation Domain Mapping:
+
+  R175H
+    Protein position : 175
+    Domain           : DNA-Binding Domain (DBD)
+    Impact           : Missense — single amino acid change
+    Severity score   : 8 / 10
+
+  R248W
+    Protein position : 248
+    Domain           : DNA-Binding Domain (DBD)
+    Impact           : Missense — single amino acid change
+    Severity score   : 8 / 10
+
+  R273H
+    Protein position : 273
+    Domain           : DNA-Binding Domain (DBD)
+    Impact           : Missense — single amino acid change
+    Severity score   : 8 / 10
+
+  G245S
+    Protein position : 245
+    Domain           : DNA-Binding Domain (DBD)
+    Impact           : Missense — single amino acid change
+    Severity score   : 8 / 10
+
+  Y220C
+    Protein position : 220
+    Domain           : DNA-Binding Domain (DBD)
+    Impact           : Missense — single amino acid change
+    Severity score   : 8 / 10
+
+  Domain Distribution:
+    DNA-Binding Domain            : 5
+
+============================================================
+SECTION 7 — KEY FINDINGS
+============================================================
+
+  1. SEQUENCE INTEGRITY
+     TP53 mRNA (NM_000546.6) is 2,512 bp long encoding
+     a 393 amino acid protein. BLAST confirmed 100%
+     identity to the official NCBI reference sequence.
+
+  2. VARIANT LANDSCAPE
+     2,319 TP53 variants identified in ClinVar.
+     410 are pathogenic or likely pathogenic.
+     80% are single nucleotide variants.
+     Variants linked to 420 unique conditions.
+
+  3. MUTATION PATTERNS
+     14 unique mutated positions identified.
+     Transitions are more common than transversions.
+     Hotspot positions are repeatedly mutated across
+     many different cancer patients.
+
+  4. PROTEIN IMPACT
+     All 5 modelled hotspot mutations are Missense.
+     All fall in the DNA-Binding Domain (aa 102-292).
+     All scored 8/10 severity — high cancer relevance.
+     Each disables p53 DNA-binding by a different mechanism:
+       R175H — collapses entire p53 3D structure
+       R248W — blocks direct DNA contact
+       R273H — breaks DNA backbone grip
+       G245S — collapses DNA-binding loop
+       Y220C — destabilises protein structure
+
+  5. CONSERVATION
+     18 of 20 BLAST hits show 100% sequence identity.
+     All hits are human TP53 transcript variants.
+     Average identity across all hits: 99.46%.
+
+============================================================
+SECTION 8 — BIOLOGICAL CONCLUSION
+============================================================
+
+  This pipeline demonstrates at the molecular level
+  why TP53 mutations cause cancer:
+
+  1. TP53 encodes p53 — 393 amino acids
+  2. p53 grips damaged DNA via the DNA-Binding Domain
+  3. Single nucleotide changes at critical positions
+     (R175, R248, R273, G245, Y220) destroy this grip
+  4. Without grip — repair genes are never activated
+  5. Damaged cells keep dividing uncontrolled
+  6. Mutant p53 silences the healthy copy
+     (Dominant Negative Effect)
+  7. The cell loses all quality control
+  8. Cancer develops
+
+  The DNA-Binding Domain is the primary target of
+  cancer mutations in TP53 because disabling it
+  completely removes the cell's protection against
+  uncontrolled division.
+
+============================================================
+SECTION 9 — PIPELINE SUMMARY
+============================================================
+
+  Script 01  Fetch TP53 sequence        ✓ Complete
+  Script 02  Sequence quality control   ✓ Complete
+  Script 03  Variant processing         ✓ Complete
+  Script 04  Mutation analysis          ✓ Complete
+  Script 05  Protein translation        ✓ Complete
+  Script 06  BLAST analysis             ✓ Complete
+  Script 07  Functional annotation      ✓ Complete
+  Script 08  Final report               ✓ Complete
+
+  Generated figures  :
+    ✓ aa_changes_per_mutation.png
+    ✓ blast_evalue.png
+    ✓ blast_identity.png
+    ✓ domain_distribution.png
+    ✓ mutation_hotspots.png
+    ✓ mutation_severity_scores.png
+    ✓ mutations_on_domain_map.png
+    ✓ nucleotide_changes.png
+    ✓ nucleotide_frequency.png
+    ✓ pipeline_summary.png
+    ✓ protein_length_comparison.png
+    ✓ transition_transversion.png
+
+  Generated tables   :
+    ✓ blast_summary.csv
+    ✓ domain_impact_table.csv
+    ✓ mutation_analysis.csv
+    ✓ protein_mutation_analysis.csv
